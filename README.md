@@ -6,7 +6,7 @@ Mac 版在 [haruhaluha/haru-memo](https://github.com/haruhaluha/haru-memo)。
 
 ## 下载和安装
 
-1. 打开右边的 **Releases**，下载最新版里的 `haru-memo_版本号_x64-setup.exe`（约 21 MB）。
+1. 打开右边的 **Releases**，下载最新版里的 `haru-memo_版本号_x64-setup.exe`（约 85 MB，带了四种粗细的字体）。
 2. 双击安装。不用管理员权限，装在自己的用户目录里。
 3. 第一次打开时，Windows 可能会弹出蓝色的「Windows 已保护你的电脑」。这是因为安装包还没有花钱买微软的签名证书，不是病毒。点 **更多信息**，再点 **仍要运行** 就行。
 
